@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Countdown Timer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <div class="app-shell">
+    <div class="timer-card">
+
+      <h1 class="app-title">Countdown Timer</h1>
+
+      <div class="time-input-row">
+        <input type="number" min="0" id="t-hour" class="time-input" placeholder="HH">
+        <input type="number" min="0" max="59" id="t-minute" class="time-input" placeholder="MM">
+        <input type="number" min="0" max="59" id="t-second" class="time-input" placeholder="SS">
+      </div>
+
+      <div class="timer-display-box">
+        <div id="timer-screen" class="timer-display">
+          00 : 00 : 00
+        </div>
+      </div>
+
+      <div id="quote-box"></div>
+
+      <div class="action-bar">
+        <button id="btn-start" class="action-btn start">Start</button>
+        <button id="btn-pause" class="action-btn pause">Pause</button>
+        <button id="btn-resume" class="action-btn start">Resume</button>
+        <button id="btn-reset" class="action-btn reset">Reset</button>
+
+      </div>
+
+      <audio src="./assets/audio/happy.wav" id="alarm-sound"></audio>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
